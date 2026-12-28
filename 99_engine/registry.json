@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "counts": {
+    "total": 13,
+    "atoms": 11,
+    "sources": 2,
+    "tombstones": 0,
+    "by_type": {
+      "axiom": 2,
+      "definition": 2,
+      "result": 3,
+      "example": 1,
+      "counterexample": 1,
+      "method": 2,
+      "source": 2
+    }
+  },
+  "notes": {
+    "cas-3mvvjm7j": {
+      "id": "cas-3mvvjm7j",
+      "layer": "atom",
+      "type": "counterexample",
+      "subtype": null,
+      "stem": "Converse of Lagrange Theorem Fails",
+      "h1": "Converse of Lagrange's Theorem Fails",
+      "path": "01_atoms/counterexamples/Converse of Lagrange Theorem Fails.md",
+      "domains": [
+        "abstract-algebra"
+      ],
+      "aliases": [],
+      "normalized_key": "converseoflagrangetheoremfails",
+      "status": "verified"
+    },
+    "cas-atfqkg50": {
+      "id": "cas-atfqkg50",
+      "layer": "atom",
+      "type": "example",
+      "subtype": null,
+      "stem": "Alternating Group A4",
+      "h1": "Alternating Group $A_4$",
+      "path": "01_atoms/examples/Alternating Group A4.md",
+      "domains": [
+        "abstract-algebra"
+      ],
+      "aliases": [
+        "A4"
+      ],
+      "normalized_key": "alternatinggroupa4",
+      "status": "verified"
+    },
+    "fnd-827jz7gp": {
+      "id": "fnd-827jz7gp",
+      "layer": "atom",
+      "type": "definition",
+      "subtype": null,
+      "stem": "Group",
+      "h1": "Group",
+      "path": "01_atoms/definitions/Group.md",
+      "domains": [
+        "abstract-algebra"
+      ],
+      "aliases": [],
+      "normalized_key": "group",
+      "status": "verified"
+    },
+    "fnd-b6hncsgh": {
+      "id": "fnd-b6hncsgh",
+      "layer": "atom",
+      "type": "axiom",
+      "subtype": null,
+      "stem": "Set (ZFC)",
+      "h1": "Set (ZFC)",
+      "path": "01_atoms/axioms/Set (ZFC).md",
+      "domains": [
+        "foundations"
+      ],
+      "aliases": [],
+      "normalized_key": "set(zfc)",
+      "status": "verified"
+    },
+    "fnd-t7r5map2": {
+      "id": "fnd-t7r5map2",
+      "layer": "atom",
+      "type": "definition",
+      "subtype": null,
+      "stem": "Subgroup",
+      "h1": "Subgroup",
+      "path": "01_atoms/definitions/Subgroup.md",
+      "domains": [
+        "abstract-algebra"
+      ],
+      "aliases": [],
+      "normalized_key": "subgroup",
+      "status": "verified"
+    },
+    "fnd-zhtyq8f3": {
+      "id": "fnd-zhtyq8f3",
+      "layer": "atom",
+      "type": "axiom",
+      "subtype": null,
+      "stem": "Well-Ordering Principle",
+      "h1": "Well-Ordering Principle",
+      "path": "01_atoms/axioms/Well-Ordering Principle.md",
+      "domains": [
+        "foundations"
+      ],
+      "aliases": [],
+      "normalized_key": "wellorderingprinciple",
+      "status": "verified"
+    },
+    "mth-jmkmnzjj": {
+      "id": "mth-jmkmnzjj",
+      "layer": "atom",
+      "type": "method",
+      "subtype": "proof-technique",
+      "stem": "Coset Partition Counting",
+      "h1": "Coset Partition Counting",
+      "path": "01_atoms/methods/Coset Partition Counting.md",
+      "domains": [
+        "abstract-algebra"
+      ],
+      "aliases": [],
+      "normalized_key": "cosetpartitioncounting",
+      "status": "verified",
+      "kind": "proof-technique"
+    },
+    "mth-mhw7h6fm": {
+      "id": "mth-mhw7h6fm",
+      "layer": "atom",
+      "type": "method",
+      "subtype": "algorithm",
+      "stem": "Euclidean Algorithm",
+      "h1": "Euclidean Algorithm",
+      "path": "01_atoms/methods/Euclidean Algorithm.md",
+      "domains": [
+        "number-theory"
+      ],
+      "aliases": [],
+      "normalized_key": "euclideanalgorithm",
+      "status": "draft",
+      "kind": "algorithm"
+    },
+    "res-5z6pynpd": {
+      "id": "res-5z6pynpd",
+      "layer": "atom",
+      "type": "result",
+      "subtype": "theorem",
+      "stem": "Lagrange Theorem",
+      "h1": "Lagrange's Theorem",
+      "path": "01_atoms/results/Lagrange Theorem.md",
+      "domains": [
+        "abstract-algebra"
+      ],
+      "aliases": [
+        "Lagrange's Theorem"
+      ],
+      "normalized_key": "lagrangetheorem",
+      "status": "verified",
+      "role": "theorem"
+    },
+    "res-fcrka1rm": {
+      "id": "res-fcrka1rm",
+      "layer": "atom",
+      "type": "result",
+      "subtype": "conjecture",
+      "stem": "Twin Prime Conjecture",
+      "h1": "Twin Prime Conjecture",
+      "path": "01_atoms/results/Twin Prime Conjecture.md",
+      "domains": [
+        "number-theory"
+      ],
+      "aliases": [],
+      "normalized_key": "twinprimeconjecture",
+      "status": "draft",
+      "role": "conjecture"
+    },
+    "res-z2178dsf": {
+      "id": "res-z2178dsf",
+      "layer": "atom",
+      "type": "result",
+      "subtype": "theorem",
+      "stem": "Integration by Parts",
+      "h1": "Integration by Parts",
+      "path": "01_atoms/results/Integration by Parts.md",
+      "domains": [
+        "real-analysis"
+      ],
+      "aliases": [],
+      "normalized_key": "integrationbyparts",
+      "status": "draft",
+      "role": "theorem"
+    },
+    "sss-hy83kvzj": {
+      "id": "sss-hy83kvzj",
+      "layer": "source",
+      "type": "source",
+      "subtype": "book",
+      "stem": "Source - Gallian - Contemporary Abstract Algebra",
+      "h1": "Gallian ? Contemporary Abstract Algebra",
+      "path": "02_sources/books/Source - Gallian - Contemporary Abstract Algebra.md",
+      "domains": [
+        "abstract-algebra"
+      ],
+      "aliases": [],
+      "normalized_key": "sourcegalliancontemporaryabstractalgebra",
+      "source_kind": "book",
+      "author": "Joseph A. Gallian",
+      "edition": "9th"
+    },
+    "sss-xk2gwrjj": {
+      "id": "sss-xk2gwrjj",
+      "layer": "source",
+      "type": "source",
+      "subtype": "course",
+      "stem": "Source - Fall 2026 - MATH 102 Calculus II",
+      "h1": "MATH 102 ? Calculus II (Fall 2026)",
+      "path": "02_sources/courses/Source - Fall 2026 - MATH 102 Calculus II.md",
+      "domains": [
+        "real-analysis"
+      ],
+      "aliases": [],
+      "normalized_key": "sourcefall2026math102calculusii",
+      "source_kind": "course",
+      "author": "Standard Undergraduate Curriculum",
+      "edition": "Fall 2026"
+    }
+  },
+  "by_stem": {
+    "Alternating Group A4": "cas-atfqkg50",
+    "Converse of Lagrange Theorem Fails": "cas-3mvvjm7j",
+    "Coset Partition Counting": "mth-jmkmnzjj",
+    "Euclidean Algorithm": "mth-mhw7h6fm",
+    "Group": "fnd-827jz7gp",
+    "Integration by Parts": "res-z2178dsf",
+    "Lagrange Theorem": "res-5z6pynpd",
+    "Set (ZFC)": "fnd-b6hncsgh",
+    "Source - Fall 2026 - MATH 102 Calculus II": "sss-xk2gwrjj",
+    "Source - Gallian - Contemporary Abstract Algebra": "sss-hy83kvzj",
+    "Subgroup": "fnd-t7r5map2",
+    "Twin Prime Conjecture": "res-fcrka1rm",
+    "Well-Ordering Principle": "fnd-zhtyq8f3"
+  },
+  "by_stem_lower": {
+    "alternating group a4": "cas-atfqkg50",
+    "converse of lagrange theorem fails": "cas-3mvvjm7j",
+    "coset partition counting": "mth-jmkmnzjj",
+    "euclidean algorithm": "mth-mhw7h6fm",
+    "group": "fnd-827jz7gp",
+    "integration by parts": "res-z2178dsf",
+    "lagrange theorem": "res-5z6pynpd",
+    "set (zfc)": "fnd-b6hncsgh",
+    "source - fall 2026 - math 102 calculus ii": "sss-xk2gwrjj",
+    "source - gallian - contemporary abstract algebra": "sss-hy83kvzj",
+    "subgroup": "fnd-t7r5map2",
+    "twin prime conjecture": "res-fcrka1rm",
+    "well-ordering principle": "fnd-zhtyq8f3"
+  },
+  "by_normalized": {
+    "a4": "cas-atfqkg50",
+    "alternatinggroupa4": "cas-atfqkg50",
+    "converseoflagrangetheoremfails": "cas-3mvvjm7j",
+    "cosetpartitioncounting": "mth-jmkmnzjj",
+    "euclideanalgorithm": "mth-mhw7h6fm",
+    "group": "fnd-827jz7gp",
+    "integrationbyparts": "res-z2178dsf",
+    "lagrange'stheorem": "res-5z6pynpd",
+    "lagrangetheorem": "res-5z6pynpd",
+    "set(zfc)": "fnd-b6hncsgh",
+    "sourcefall2026math102calculusii": "sss-xk2gwrjj",
+    "sourcegalliancontemporaryabstractalgebra": "sss-hy83kvzj",
+    "subgroup": "fnd-t7r5map2",
+    "twinprimeconjecture": "res-fcrka1rm",
+    "wellorderingprinciple": "fnd-zhtyq8f3"
+  },
+  "tombstones": {}
+}

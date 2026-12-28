@@ -1,0 +1,5 @@
+# 99_engine/requirements.txt
+# Python dependencies for Math Garden engine scripts and GitHub Actions CI.
+PyYAML>=6.0,<7.0
+ruamel.yaml>=0.18,<1.0
+networkx>=3.0,<4.0

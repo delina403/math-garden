@@ -11,6 +11,17 @@
 #     CW Complex, ZFC, LU Decomposition, IID Random Variables).
 
 allowed_tokens:
+  # Roman Numerals (Calculus II/III, Type II Error, Hilbert Problems, etc.)
+  - II
+  - III
+  - IV
+  - VI
+  - VII
+  - VIII
+  - IX
+  - XI
+  - XII
+
   # Foundations, Logic & Proof Structure
   - ZFC
   - ZF
@@ -100,7 +111,7 @@ allowed_tokens:
   - OLS
   - MLE
 
-# Regex patterns evaluated per space-separated token in lint_vault.py
+# Regex patterns evaluated per space-separated token in new_note.py and lint_vault.py
 allowed_patterns:
   # Lowercase parameter prefixes: p-Group, p-Adic, p-Series, n-Sphere, k-Form, d-Regular
   - "^[a-z]-[A-Z][a-z]+$"

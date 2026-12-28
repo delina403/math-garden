@@ -1,7 +1,24 @@
 /* .obsidian/snippets/math-callouts.css
  * Shared Math Garden callout styling for Obsidian and the forked-Obsidian web build.
- * Supports Model B dynamic source lenses via native Obsidian data-callout-metadata hooks.
+ * Renders subtle right-aligned micro-pill tags for controlled Model B pedagogical lenses
+ * and keeps source-linked (sss-*) metadata invisible until hover to avoid visual clutter.
  */
+
+.callout[data-callout="proof"],
+.callout[data-callout="claim"],
+.callout[data-callout="lemma"],
+.callout[data-callout="remark"],
+.callout[data-callout="notation"] {
+  --mg-pill-opacity: 0.82;
+}
+
+.callout[data-callout="proof"] > .callout-title,
+.callout[data-callout="claim"] > .callout-title,
+.callout[data-callout="lemma"] > .callout-title,
+.callout[data-callout="remark"] > .callout-title,
+.callout[data-callout="notation"] > .callout-title {
+  align-items: center;
+}
 
 .callout[data-callout="proof"] {
   --callout-color: 99, 102, 241;
@@ -10,7 +27,7 @@
   background-color: rgba(var(--callout-color), 0.06);
 }
 
-.callout[data-callout="proof"] .callout-title {
+.callout[data-callout="proof"] > .callout-title {
   font-weight: 600;
   letter-spacing: 0.01em;
 }
@@ -45,4 +62,72 @@
   --callout-icon: lucide-pen-tool;
   border-left: 3px solid rgba(var(--callout-color), 0.75);
   background-color: rgba(var(--callout-color), 0.05);
+}
+
+/* Per-lens subtle color accents (matches 99_engine/spec/lenses.yml) */
+.callout[data-callout="remark"][data-callout-metadata="intuition"] {
+  --callout-color: 20, 184, 166;
+}
+.callout[data-callout="remark"][data-callout-metadata="computational"] {
+  --callout-color: 59, 130, 246;
+}
+.callout[data-callout="remark"][data-callout-metadata="olympiad"] {
+  --callout-color: 245, 158, 11;
+}
+.callout[data-callout="remark"][data-callout-metadata="visual"] {
+  --callout-color: 139, 92, 246;
+}
+
+/* Tiny quiet right-aligned micro-pill tags for pedagogical lenses */
+.callout[data-callout="remark"][data-callout-metadata="intuition"] > .callout-title::after,
+.callout[data-callout="remark"][data-callout-metadata="computational"] > .callout-title::after,
+.callout[data-callout="remark"][data-callout-metadata="olympiad"] > .callout-title::after,
+.callout[data-callout="remark"][data-callout-metadata="visual"] > .callout-title::after {
+  margin-left: auto;
+  flex-shrink: 0;
+  font-size: 0.68em;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: 0.03em;
+  padding: 0.08em 0.55em;
+  border-radius: 999px;
+  color: rgb(var(--callout-color));
+  background-color: rgba(var(--callout-color), 0.11);
+  border: 1px solid rgba(var(--callout-color), 0.28);
+  opacity: var(--mg-pill-opacity);
+}
+
+.callout[data-callout="remark"][data-callout-metadata="intuition"] > .callout-title::after {
+  content: "intuition";
+}
+.callout[data-callout="remark"][data-callout-metadata="computational"] > .callout-title::after {
+  content: "computational";
+}
+.callout[data-callout="remark"][data-callout-metadata="olympiad"] > .callout-title::after {
+  content: "olympiad";
+}
+.callout[data-callout="remark"][data-callout-metadata="visual"] > .callout-title::after {
+  content: "visual";
+}
+
+/* Source-linked callouts (|sss-xxxxxxxx): invisible at rest, whisper-quiet chip on hover */
+.callout[data-callout-metadata^="sss-"] > .callout-title::after {
+  content: "source";
+  margin-left: auto;
+  flex-shrink: 0;
+  font-size: 0.65em;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: 0.03em;
+  padding: 0.06em 0.5em;
+  border-radius: 999px;
+  color: rgb(var(--callout-color));
+  background-color: rgba(var(--callout-color), 0.10);
+  border: 1px solid rgba(var(--callout-color), 0.25);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.callout[data-callout-metadata^="sss-"]:hover > .callout-title::after {
+  opacity: 0.72;
 }

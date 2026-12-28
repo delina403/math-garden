@@ -1,0 +1,28 @@
+# 99_engine/spec/lenses.yml
+# Controlled allowlist of pedagogical lens tags for Model B callout metadata
+# (e.g., > [!remark|intuition], > [!remark|computational], > [!remark|visual]).
+#
+# Note:
+#   - Core rigor lives directly in the canonical note body (not a separate lens).
+#   - Textbook/course source lenses use live sss-xxxxxxxx IDs verified against registry.json.
+
+pedagogical_lenses:
+  - slug: intuition
+    label: "Intuition"
+    color: "#14b8a6"
+    scope: "Plain-language motivation, mental models, conceptual takeaways, and why a result matters."
+
+  - slug: computational
+    label: "Computational"
+    color: "#3b82f6"
+    scope: "Worked heuristics (e.g., LIATE), calculation recipes, complexity notes, and algorithmic tips."
+
+  - slug: olympiad
+    label: "Olympiad"
+    color: "#f59e0b"
+    scope: "Competition problem-solving tricks, bounding shortcuts, extremal framing, and contest lemmas."
+
+  - slug: visual
+    label: "Visual"
+    color: "#8b5cf6"
+    scope: "Geometric interpretations, static diagrams (95_assets/), and future GeoGebra/Maple embeds."
