@@ -1,0 +1,12 @@
+# Local Obsidian state (ignore everything except tracked shared snippets)
+.obsidian/*
+!.obsidian/snippets/
+
+# Compiled engine artifacts & Python cache
+99_engine/build/
+__pycache__/
+*.py[cod]
+
+# OS junk
+.DS_Store
+Thumbs.db

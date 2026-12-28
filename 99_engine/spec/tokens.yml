@@ -1,0 +1,112 @@
+# 99_engine/spec/tokens.yml
+# Curated case-sensitive math tokens and regex patterns exempt from standard Title Case.
+# Audited across all branches of mathematics (Foundations, Algebra, Number Theory,
+# Analysis, ODE/PDE, Geometry, Topology, Combinatorics, Probability, Optimization, CS).
+#
+# UNDERGRAD-CLARITY ABBREVIATION RULE:
+#   - Primary standalone notes still spell out readable names (Greatest Common Divisor.md,
+#     Mean Value Theorem.md) with short forms stored in YAML aliases & # H1.
+#   - Acronyms below are permitted in compound titles (GCD and LCM Identity, LP Duality)
+#     or where the acronym is the standard textbook name (AM-GM Inequality, KKT Conditions,
+#     CW Complex, ZFC, LU Decomposition, IID Random Variables).
+
+allowed_tokens:
+  # Foundations, Logic & Proof Structure
+  - ZFC
+  - ZF
+  - NBG
+  - CNF
+  - DNF
+  - TFAE
+
+  # Algebra, Linear Algebra & Number Theory
+  - GCD
+  - LCM
+  - PID
+  - UFD
+  - ED
+  - SVD
+  - LU
+  - QR
+  - RREF
+  - REF
+  - Fp
+  - Fq
+  - Zp
+  - Qp
+
+  # Standard n-Indexed Spaces & Objects (safe: none collide with English stoplist words)
+  - Rn
+  - Cn
+  - Zn
+  - Qn
+  - Nn
+  - Sn
+  - Dn
+  - Tn
+  - Kn
+  - Pn
+  - Un
+  - Bn
+  - Hn
+
+  # Analysis, Measure Theory, ODE, PDE & Olympiads
+  - ODE
+  - PDE
+  - SDE
+  - DAE
+  - IVP
+  - BVP
+  - KAM
+  - KdV
+  - WKB
+  - FFT
+  - DFT
+  - Lp
+  - Lq
+  - Lr
+  - Hp
+  - Ck
+  - Hk
+  - Wkp
+  - BV
+  - BMO
+  - AM
+  - GM
+  - HM
+  - QM
+  - RMS
+
+  # Geometry & Topology
+  - CW
+
+  # Combinatorics, Graph Theory, Probability, Statistics, Optimization & Computation
+  - DAG
+  - BFS
+  - DFS
+  - MST
+  - SAT
+  - NP
+  - co-NP
+  - PSPACE
+  - LP
+  - ILP
+  - SDP
+  - KKT
+  - KL
+  - IID
+  - ANOVA
+  - MCMC
+  - OLS
+  - MLE
+
+# Regex patterns evaluated per space-separated token in lint_vault.py
+allowed_patterns:
+  # Lowercase parameter prefixes: p-Group, p-Adic, p-Series, n-Sphere, k-Form, d-Regular
+  - "^[a-z]-[A-Z][a-z]+$"
+  # Single-letter + numeric index: A4, D4, S3, Q8, K5, K33, L1, L2, C0, C1, T2, M11, M24
+  - "^[A-Z][0-9]+$"
+  # Classical matrix/Lie groups & projective spaces: GL2, GLn, SL2, SLn, SO3, SOn, SU2, SUn, RP2, RPn, CP1, CPn
+  - "^(?:P?GL|P?SL|SO|SU|Sp|RP|CP|HP)(?:[0-9]+|[nk])$"
+  # Parameterized satisfiability problems: 2-SAT, 3-SAT, k-SAT
+  - "^(?:[0-9]+|k)-SAT$"

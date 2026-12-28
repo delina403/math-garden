@@ -1,0 +1,192 @@
+# 99_engine/spec/qualifiers.yml
+# Controlled allowlist of singular, 7-bit ASCII trailing (<Context>) filename qualifiers.
+# Scope: Balanced all-of-mathematics core across undergraduate, reference-book, and olympiad math.
+#
+# DISAMBIGUATION PRECEDENCE (always pick the highest applicable tier):
+#   1. morphisms_and_operators  (maps/operators: Kernel (Linear Map), Kernel (Integral Operator))
+#   2. objects_and_elements     (individual entities: Partition (Interval), Period (Markov Chain))
+#   3. spaces_and_structures    (ambient structures & generality ladders: Compact Set (Metric Space), Root (Tree))
+#   4. foundations_and_logic    (formal/order frameworks: Set (ZFC), Consistency (Formal System))
+#   5. domains                  (LAST RESORT: eponymous theorem collisions & discipline-wide concepts)
+#
+# ANTI-FALLBACK RULE:
+#   Never pick a sloppy broader qualifier just to pass lint_vault.py. If a source introduces a
+#   genuine new context not listed here, add it to this file via PR.
+#
+# Note: Special tokens used here (ZFC, ODE, PDE, Lp, CW) are mirrored in tokens.yml.
+
+morphisms_and_operators:
+  - Group Homomorphism
+  - Ring Homomorphism
+  - Field Homomorphism
+  - Module Homomorphism
+  - Linear Map
+  - Linear Operator
+  - Differential Operator
+  - Integral Operator
+  - Continuous Map
+  - Smooth Map
+  - Holomorphic Map
+  - Measurable Map
+  - Graph Homomorphism
+  - Functor
+  - Chain Map
+
+objects_and_elements:
+  # Foundations, Arithmetic & Algebra
+  - Set
+  - Integer
+  - Group Element
+  - Ring Element
+  - Group Action
+  - Polynomial
+  - Matrix
+  - Vector
+  - Tensor
+  - Bilinear Form
+  - Quadratic Form
+  - Representation
+  # Analysis, Differential Equations & Dynamics
+  - Interval
+  - Sequence
+  - Series
+  - Function
+  - Measure
+  - Vector Field
+  - Differential Form
+  - Differential Equation
+  - Dynamical System
+  # Geometry, Topology & Combinatorics
+  - Circle
+  - Triangle
+  - Curve
+  - Surface
+  - Polytope
+  - Convex Set
+  - Vertex
+  - Permutation
+  # Probability, Statistics, Optimization & Computation
+  - Random Variable
+  - Stochastic Process
+  - Markov Chain
+  - Estimator
+  - Linear Program
+  - Algorithm
+  - Formal Language
+
+spaces_and_structures:
+  # Algebraic & Number-Theoretic
+  - Monoid
+  - Group
+  - Lie Group
+  - Ring
+  - Commutative Ring
+  - Integral Domain
+  - Field
+  - Field Extension
+  - Number Field
+  - Module
+  - Vector Space
+  - Inner Product Space
+  - Algebra
+  - Lie Algebra
+  - Boolean Algebra
+  # Analytic, Measure-Theoretic & Probabilistic
+  - Real Line
+  - Euclidean Space
+  - Complex Plane
+  - Metric Space
+  - Normed Space
+  - Banach Space
+  - Hilbert Space
+  - Topological Vector Space
+  - Lp Space
+  - Sobolev Space
+  - Banach Algebra
+  - Measurable Space
+  - Measure Space
+  - Probability Space
+  # Topological, Geometric, Discrete & Categorical
+  - Topological Space
+  - Topological Manifold
+  - Smooth Manifold
+  - Riemannian Manifold
+  - Affine Space
+  - Projective Space
+  - Hyperbolic Space
+  - CW Complex
+  - Simplicial Complex
+  - Fiber Bundle
+  - Vector Bundle
+  - Algebraic Variety
+  - Scheme
+  - Point Lattice
+  - Graph
+  - Directed Graph
+  - Tree
+  - Matroid
+  - Category
+  - Chain Complex
+
+foundations_and_logic:
+  - ZFC
+  - Propositional Logic
+  - First-Order Logic
+  - Modal Logic
+  - Type Theory
+  - Formal System
+  - Partial Order
+  - Total Order
+  - Order Lattice
+
+domains:
+  # Foundations, Logic & Category Theory
+  - Mathematical Logic
+  - Set Theory
+  - Computability Theory
+  - Order Theory
+  - Category Theory
+  # Algebra & Number Theory
+  - Abstract Algebra
+  - Group Theory
+  - Ring Theory
+  - Field Theory
+  - Galois Theory
+  - Commutative Algebra
+  - Linear Algebra
+  - Representation Theory
+  - Homological Algebra
+  - Number Theory
+  # Analysis, Dynamics & Differential Equations
+  - Real Analysis
+  - Complex Analysis
+  - Measure Theory
+  - Functional Analysis
+  - Harmonic Analysis
+  - Ergodic Theory
+  - ODE
+  - PDE
+  # Geometry & Topology
+  - Euclidean Geometry
+  - Projective Geometry
+  - Hyperbolic Geometry
+  - Convex Geometry
+  - Discrete Geometry
+  - Differential Geometry
+  - Algebraic Geometry
+  - Topology
+  - Algebraic Topology
+  - Differential Topology
+  # Discrete, Probability, Computation & Applied
+  - Combinatorics
+  - Graph Theory
+  - Probability Theory
+  - Statistics
+  - Information Theory
+  - Coding Theory
+  - Cryptography
+  - Numerical Analysis
+  - Optimization
+  - Game Theory
+  - Complexity Theory
+  - Mathematical Physics

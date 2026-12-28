@@ -1,0 +1,113 @@
+# 99_engine/spec/domains.yml
+# Controlled allowlist of coarse-grained kebab-case domain slugs for YAML domains: [...].
+# Order defines circular affinity around the 3D Causal Cone [0, 2pi) for 2-domain seam placement.
+# Empty domains occupy 0 degrees in the 3D Cone until populated.
+#
+# Convention (Scale Patch 4):
+#   - domains[0] is the primary home domain (color + wedge capacity).
+#   - All 8 original Phase 1 starter slugs are preserved verbatim.
+#   - "olympiad" is a Model B pedagogical lens tag, NOT a domain slug (tag olympiad atoms
+#     by their true mathematical branch: number-theory, combinatorics, geometry, etc.).
+#   - Calculus I-III are represented as first-class Layer 2 Trails in 02_sources/ bridging
+#     real-analysis, linear-algebra, and differential-geometry.
+
+domains:
+  - slug: foundations
+    label: "Foundations & Logic"
+    color: "#d4a24c"
+    scope: "Mathematical logic, set theory (ZFC), order theory, type theory, category theory."
+
+  - slug: theoretical-cs
+    label: "Theoretical CS"
+    color: "#64748b"
+    scope: "Algorithms, computability, complexity theory, formal languages, coding theory, cryptography."
+
+  - slug: graph-theory
+    label: "Graph Theory"
+    color: "#14b8a6"
+    scope: "Graphs, trees, matchings, network flows, planar, extremal, and spectral graph theory."
+
+  - slug: combinatorics
+    label: "Combinatorics"
+    color: "#10b981"
+    scope: "Enumerative, bijective, extremal, and algebraic combinatorics, generating functions, matroids."
+
+  - slug: number-theory
+    label: "Number Theory"
+    color: "#f59e0b"
+    scope: "Elementary and olympiad number theory, modular arithmetic, algebraic and analytic number theory."
+
+  - slug: abstract-algebra
+    label: "Abstract Algebra"
+    color: "#6366f1"
+    scope: "Groups, rings, fields, Galois theory, modules, commutative/homological algebra, representations."
+
+  - slug: algebraic-geometry
+    label: "Algebraic Geometry"
+    color: "#7c3aed"
+    scope: "Affine and projective varieties, algebraic curves, schemes, sheaves."
+
+  - slug: linear-algebra
+    label: "Linear Algebra"
+    color: "#3b82f6"
+    scope: "Vector spaces, linear maps, matrices, bilinear/quadratic forms, multilinear algebra."
+
+  - slug: geometry
+    label: "Geometry"
+    color: "#0ea5e9"
+    scope: "Euclidean (including olympiad), projective, hyperbolic, affine, convex, and discrete geometry."
+
+  - slug: topology
+    label: "Topology"
+    color: "#06b6d4"
+    scope: "Point-set topology, fundamental group, homology/cohomology, algebraic and differential topology."
+
+  - slug: differential-geometry
+    label: "Differential Geometry"
+    color: "#0891b2"
+    scope: "Curves, surfaces, smooth and Riemannian manifolds, differential forms, Lie groups, bundles."
+
+  - slug: mathematical-physics
+    label: "Mathematical Physics"
+    color: "#8b5cf6"
+    scope: "Classical, quantum, and statistical mechanics formalism, symplectic geometry, gauge theory."
+
+  - slug: differential-equations
+    label: "Differential Equations"
+    color: "#ec4899"
+    scope: "ODEs, PDEs, dynamical systems, stability theory, calculus of variations."
+
+  - slug: complex-analysis
+    label: "Complex Analysis"
+    color: "#f43f5e"
+    scope: "Holomorphic and meromorphic functions, contour integration, residues, conformal mapping."
+
+  - slug: functional-analysis
+    label: "Functional Analysis"
+    color: "#e11d48"
+    scope: "Banach and Hilbert spaces, linear operators, spectral theory, distributions, harmonic analysis."
+
+  - slug: real-analysis
+    label: "Real Analysis"
+    color: "#ef4444"
+    scope: "Single-variable, multivariable, and vector calculus, limits, sequences/series, metric spaces, classical inequalities."
+
+  - slug: measure-theory
+    label: "Measure Theory"
+    color: "#f97316"
+    scope: "Sigma-algebras, measures, Lebesgue integration, Lp spaces, ergodic theory."
+
+  - slug: probability
+    label: "Probability"
+    color: "#ea580c"
+    scope: "Probability spaces, random variables, limit theorems, stochastic processes, information theory."
+
+  - slug: statistics
+    label: "Statistics"
+    color: "#d97706"
+    scope: "Statistical inference, estimation, hypothesis testing, regression, Bayesian methods."
+
+  - slug: optimization
+    label: "Optimization & Numerical"
+    color: "#84cc16"
+    scope: "Linear, convex, and discrete optimization, numerical analysis, game theory."

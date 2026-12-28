@@ -1,0 +1,22 @@
+# 99_engine/spec/tombstones.yml
+# Permanent, append-only ledger of retired, merged, or split immutable note IDs.
+#
+# Invariants enforced by lint_vault.py:
+#   - Every key must match ^(fnd|res|cas|mth|sss)-[0-9a-hjkmnpqrstvwxyz]{8}$ and NEVER appear on a live note.
+#   - Retired ID keys are append-only (never deleted once merged to main).
+#   - action must be one of: merged | split | removed.
+#   - action: merged  -> merged_into MUST be a single currently live ID (no chains, no cycles; web HTTP 301).
+#   - action: split   -> split_into MUST list >= 2 currently live IDs, merged_into: null (web disambiguation).
+#   - action: removed -> merged_into: null, split_into: [] (web HTTP 410 Gone).
+#   - Zero files in 95_assets/ may retain a retired ID prefix.
+#
+# Example entries:
+#   res-8k2m4p9q:
+#     action: merged
+#     merged_into: res-2n7x9c4b
+#     split_into: []
+#     former_stem: "Lagrange Lemma"
+#     reason: "Duplicate of Lagrange Theorem"
+#     date: "2026-12-27"
+
+retired_ids: {}

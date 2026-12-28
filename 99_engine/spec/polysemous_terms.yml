@@ -1,0 +1,174 @@
+# 99_engine/spec/polysemous_terms.yml
+# Bare filename stems (and standalone YAML aliases) banned to prevent cross-field collisions.
+# Audited across: Foundations/Logic, Algebra, Number Theory, Analysis, Topology/Geometry,
+# Combinatorics/Graph Theory, Probability/Statistics, ODE/PDE, Optimization, and Olympiads.
+#
+# Linter rules (enforced by lint_vault.py):
+#   - Matched case-insensitively (and hyphen/space normalized) against bare stems & aliases.
+#   - Multi-word phrases not listed here (e.g., Normal Subgroup, Prime Number, Convex Set)
+#     and qualified stems (e.g., Order (Group), Path (Graph), Pole (Complex Analysis))
+#     remain fully allowed.
+#   - All 26 original Phase 2 Spec v1.0 starter terms are preserved.
+
+banned_bare_stems:
+  # --- 1. Bare Adjectives & Properties (27) ---
+  - Analytic
+  - Bounded
+  - Closed
+  - Compact
+  - Complete
+  - Connected
+  - Continuous
+  - Convex
+  - Differentiable
+  - Exact
+  - Harmonic
+  - Homogeneous
+  - Integrable
+  - Irreducible
+  - Linear
+  - Measurable
+  - Normal
+  - Open
+  - Orthogonal
+  - Regular
+  - Separable
+  - Simple
+  - Singular
+  - Smooth
+  - Stable
+  - Symmetric
+  - Uniform
+
+  # --- 2. Heavily Recycled Core Math Nouns (104) ---
+  - Adjoint
+  - Algebra
+  - Automorphism
+  - Basis
+  - Block
+  - Boundary
+  - Center
+  - Chain
+  - Character
+  - Characteristic
+  - Chord
+  - Circuit
+  - Class
+  - Closure
+  - Cohomology
+  - Completeness
+  - Component
+  - Cone
+  - Congruence
+  - Conjugate
+  - Consistency
+  - Convergence
+  - Cover
+  - Curvature
+  - Cut
+  - Cycle
+  - Degree
+  - Density
+  - Depth
+  - Derivative
+  - Diameter
+  - Dimension
+  - Discriminant
+  - Distance
+  - Distribution
+  - Divergence
+  - Divisor
+  - Domain
+  - Dual
+  - Duality
+  - Endomorphism
+  - Entropy
+  - Equivalence
+  - Factor
+  - Filter
+  - Filtration
+  - Flow
+  - Frame
+  - Generator
+  - Genus
+  - Height
+  - Homology
+  - Homomorphism
+  - Ideal
+  - Identity
+  - Image
+  - Independence
+  - Index
+  - Integral
+  - Interior
+  - Inverse
+  - Inversion
+  - Isomorphism
+  - Kernel
+  - Lattice
+  - Limit
+  - Metric
+  - Model
+  - Moment
+  - Multiplicity
+  - Neighborhood
+  - Norm
+  - Order
+  - Orientation
+  - Partition
+  - Path
+  - Period
+  - Plane
+  - Polar
+  - Pole
+  - Power
+  - Prime
+  - Product
+  - Projection
+  - Quotient
+  - Radical
+  - Radius
+  - Range
+  - Rank
+  - Reduction
+  - Residue
+  - Resolution
+  - Root
+  - Section
+  - Signature
+  - Spectrum
+  - Stability
+  - Support
+  - Tangent
+  - Torsion
+  - Trace
+  - Unit
+  - Valuation
+  - Weight
+
+  # --- 3. Multi-Word Generality-Ladder & Cross-Structure Phrases (10) ---
+  - Absolute Continuity
+  - Bounded Set
+  - Closed Set
+  - Compact Set
+  - Connected Set
+  - Continuous Function
+  - Continuous Map
+  - Direct Product
+  - Direct Sum
+  - Open Set
+
+  # --- 4. Colliding Shared-Name Theorems (13) ---
+  - Cauchy Theorem
+  - Compactness Theorem
+  - Correspondence Theorem
+  - Dirichlet Theorem
+  - Euler Theorem
+  - First Isomorphism Theorem
+  - Hall Theorem
+  - Maximum Principle
+  - Picard Theorem
+  - Riesz Representation Theorem
+  - Second Isomorphism Theorem
+  - Spectral Theorem
+  - Third Isomorphism Theorem

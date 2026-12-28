@@ -1,0 +1,48 @@
+/* .obsidian/snippets/math-callouts.css
+ * Shared Math Garden callout styling for Obsidian and the forked-Obsidian web build.
+ * Supports Model B dynamic source lenses via native Obsidian data-callout-metadata hooks.
+ */
+
+.callout[data-callout="proof"] {
+  --callout-color: 99, 102, 241;
+  --callout-icon: lucide-check;
+  border-left: 3px solid rgba(var(--callout-color), 0.75);
+  background-color: rgba(var(--callout-color), 0.06);
+}
+
+.callout[data-callout="proof"] .callout-title {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.callout[data-callout="proof"] > .callout-content::after {
+  content: "\25A1";
+  display: block;
+  text-align: right;
+  margin-top: 0.35em;
+  line-height: 1;
+  opacity: 0.75;
+  font-style: normal;
+}
+
+.callout[data-callout="claim"],
+.callout[data-callout="lemma"] {
+  --callout-color: 100, 116, 139;
+  --callout-icon: lucide-corner-down-right;
+  border-left: 2px solid rgba(var(--callout-color), 0.65);
+  background-color: rgba(var(--callout-color), 0.05);
+}
+
+.callout[data-callout="remark"] {
+  --callout-color: 20, 184, 166;
+  --callout-icon: lucide-message-square;
+  border-left: 3px solid rgba(var(--callout-color), 0.75);
+  background-color: rgba(var(--callout-color), 0.05);
+}
+
+.callout[data-callout="notation"] {
+  --callout-color: 217, 119, 6;
+  --callout-icon: lucide-pen-tool;
+  border-left: 3px solid rgba(var(--callout-color), 0.75);
+  background-color: rgba(var(--callout-color), 0.05);
+}
