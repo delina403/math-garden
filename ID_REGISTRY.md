@@ -37,3 +37,4 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `sss-hy83kvzj` | `book` | Source - Gallian - Contemporary Abstract Algebra | Joseph A. Gallian | 9th | `abstract-algebra` | [02_sources/books/Source - Gallian - Contemporary Abstract Algebra.md](<02_sources/books/Source - Gallian - Contemporary Abstract Algebra.md>) |
 | `sss-xk2gwrjj` | `course` | Source - Fall 2026 - MATH 102 Calculus II | Standard Undergraduate Curriculum | Fall 2026 | `real-analysis` | [02_sources/courses/Source - Fall 2026 - MATH 102 Calculus II.md](<02_sources/courses/Source - Fall 2026 - MATH 102 Calculus II.md>) |
+<!-- intentional PR guard test -->

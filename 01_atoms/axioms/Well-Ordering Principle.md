@@ -18,3 +18,5 @@ Every nonempty subset $S \subseteq \mathbb{Z}_{\ge 0}$ contains a least element:
 
 > [!remark|intuition]
 > The Well-Ordering Principle guarantees termination for any integer algorithm whose invariant strictly decreases while staying nonnegative?most famously the [[Euclidean Algorithm]].
+
+Test broken link [[Nonexistent Lemma]] and banned macro $\R$.
