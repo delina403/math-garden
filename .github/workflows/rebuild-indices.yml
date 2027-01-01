@@ -1,0 +1,74 @@
+name: Rebuild Indices
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "01_atoms/**"
+      - "02_sources/**"
+      - "99_engine/spec/tombstones.yml"
+      - "99_engine/scripts/build_registry.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-indices-main
+  cancel-in-progress: false
+
+jobs:
+  rebuild-registry:
+    name: rebuild-registry
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    if: github.event_name == 'workflow_dispatch' || (!startsWith(github.event.head_commit.message, 'chore(registry):') && !contains(github.event.head_commit.message, '[skip ci]'))
+
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          token: ${{ secrets.INDEX_BOT_TOKEN || github.token }}
+
+      - name: Set up Python 3.13
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: "pip"
+          cache-dependency-path: "99_engine/requirements.txt"
+
+      - name: Install engine dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -r 99_engine/requirements.txt
+
+      - name: Rebuild deterministic registry and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for attempt in 1 2 3; do
+            python 99_engine/scripts/build_registry.py
+            python 99_engine/scripts/build_registry.py --check
+            # Milestone 3.4 hook: python 99_engine/scripts/build_graph.py
+
+            git add -- 99_engine/registry.json ID_REGISTRY.md
+            if git diff --cached --quiet; then
+              echo "Indices are already up to date; nothing to commit."
+              exit 0
+            fi
+
+            git commit -m "chore(registry): rebuild registry.json & ID_REGISTRY.md [skip ci]"
+            if git push origin HEAD:main; then
+              echo "Updated 99_engine/registry.json and ID_REGISTRY.md on main."
+              exit 0
+            fi
+
+            echo "Push race detected on attempt ${attempt}; syncing with latest origin/main and rebuilding..."
+            git fetch origin main
+            git reset --hard origin/main
+          done
+
+          echo "::error::Failed to push rebuilt indices to main after 3 attempts."
+          exit 1
